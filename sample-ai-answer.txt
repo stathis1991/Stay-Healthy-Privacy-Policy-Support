@@ -1,0 +1,8 @@
+{"date":"2026-11-20","lab":"Sample Diagnostic Lab","results":[
+{"code":"glucose","name":"Glucose","value":101,"text":null,"unit":"mg/dl","low":70,"high":100},
+{"code":"hba1c","name":"HbA1c","value":5.6,"text":null,"unit":"%","low":4.0,"high":5.7},
+{"code":"cholesterol_total","name":"Total cholesterol","value":198,"text":null,"unit":"mg/dl","low":null,"high":200},
+{"code":"ldl","name":"LDL cholesterol","value":121,"text":null,"unit":"mg/dl","low":null,"high":130},
+{"code":"vitamin_d","name":"Vitamin D","value":31,"text":null,"unit":"ng/ml","low":30,"high":100},
+{"code":"crp","name":"C-reactive protein (CRP)","value":null,"text":"Negative","unit":"","low":null,"high":null}
+]}
